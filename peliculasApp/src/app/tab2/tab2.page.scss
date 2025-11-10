@@ -1,0 +1,16 @@
+ion-toolbar {
+  --background: #e30669; 
+  --color: white;
+}
+
+ion-searchbar {
+  --background: transparent;         
+  --color: white;                     // Texto blanco
+  --placeholder-color: rgba(255,255,255,0.7); 
+
+ 
+  --icon-color: white;
+
+
+  --box-shadow: 0 0 5px rgba(255,255,255,0.3);
+}
